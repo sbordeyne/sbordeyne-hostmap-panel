@@ -1,9 +1,10 @@
 # Changelog
 
-## 0.3.2 (Unreleased)
+## 0.3.2
 
 - Security: bump transitive `cross-spawn`, `websocket-driver`, `ws`, `dompurify` and `minimatch` to patched versions.
 - Add a plugin description to `plugin.json`.
+- Release built and submitted from the `v0.3.2` tag so the archive matches its source and `package.json` version.
 - Dev server: provisioned dashboard now queries the provisioned TestData datasource and shows the hostmap.
 
 ## 0.3.1
