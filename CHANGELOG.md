@@ -1,5 +1,22 @@
 # Changelog
 
-## 1.0.0 (Unreleased)
+## 0.3.2 (Unreleased)
+
+- Security: bump transitive `cross-spawn`, `websocket-driver`, `ws`, `dompurify` and `minimatch` to patched versions.
+
+## 0.3.1
+
+- Security: pin patched transitive dependencies.
+- Target Grafana >= 13.0.0, `@grafana/*` 13.3 and React 19.
+
+## 0.3.0
+
+- Allow dashboard variables as group-by / node ID labels.
+
+## 0.2.0
+
+- Support multiple queries and a node tooltip on click.
+
+## 0.1.0
 
 Initial release.
