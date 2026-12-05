@@ -4,6 +4,7 @@
 
 - Security: bump transitive `cross-spawn`, `websocket-driver`, `ws`, `dompurify` and `minimatch` to patched versions.
 - Add a plugin description to `plugin.json`.
+- Dev server: provisioned dashboard now queries the provisioned TestData datasource and shows the hostmap.
 
 ## 0.3.1
 
