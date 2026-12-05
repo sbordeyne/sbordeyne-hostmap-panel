@@ -5,7 +5,7 @@
   "id": "sbordeyne-hostmap-panel",
   "info": {
     "keywords": ["panel", "hostmap", "infrastructure"],
-    "description": "",
+    "description": "Hexagonal host map showing the health of every host at a glance, grouped by label and colored by thresholds.",
     "author": {
       "name": "Simon Bordeyne",
       "email": "simon.bordeyne@gmail.com",

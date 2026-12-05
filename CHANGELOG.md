@@ -3,6 +3,7 @@
 ## 0.3.2 (Unreleased)
 
 - Security: bump transitive `cross-spawn`, `websocket-driver`, `ws`, `dompurify` and `minimatch` to patched versions.
+- Add a plugin description to `plugin.json`.
 
 ## 0.3.1
 
