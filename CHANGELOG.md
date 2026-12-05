@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3
+
+- Security: pin `react-router` to 7.18.7 under `@grafana/ui` (GHSA-x8j4-g9rr-8j87). Build and types only: Grafana provides it at runtime, and the bundle is unchanged.
+
 ## 0.3.2
 
 - Security: bump transitive `cross-spawn`, `websocket-driver`, `ws`, `dompurify` and `minimatch` to patched versions.
